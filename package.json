@@ -1,10 +1,13 @@
 {
-  "name": "openbpt-modeler-er",
-  "version": "0.0.1",
+  "name": "@bptlab/openbpt-modeler-er",
+  "version": "1.0.0",
   "description": "ER modeler based on diagram-js for use in the OpenBPT platform.",
   "repository": {
     "type": "git",
     "url": "https://github.com/bptlab/openbpt-modeler-er"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "author": "Maximilian König",
   "license": "MIT",
