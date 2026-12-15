@@ -32,20 +32,20 @@
     "format": "prettier --write ."
   },
   "dependencies": {
-    "bpmn-font": "^0.12.1",
+    "bpmn-font": "^0.13.0",
     "diagram-js": "^15.30.1",
-    "diagram-js-direct-editing": "^2.1.2",
-    "ids": "^1.0.5",
+    "diagram-js-direct-editing": "^3.6.0",
+    "ids": "^3.0.2",
     "inherits": "^2.0.4",
-    "min-dash": "^4.2.3",
+    "min-dash": "^5.1.0",
     "min-dom": "^5.3.0",
-    "moddle": "^6.2.3",
-    "moddle-xml": "^10.1.0",
+    "moddle": "^8.2.1",
+    "moddle-xml": "^13.0.0",
     "object-refs": "^0.4.0",
     "tiny-svg": "^4.1.4"
   },
   "devDependencies": {
-    "eslint": "^9.39.5",
+    "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-prettier": "^5.5.7",
     "prettier": "^3.10.3"
